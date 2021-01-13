@@ -13,4 +13,4 @@ getBindings - returns a BindingGroup.
 BindingGroup contains functionality to link any number of key inputs to specific results, as well as some mouse input functionality.
 
 
-The rendering/scaling methods provided in AbstractMinigameEvent are based on the x/y of AbstractMinigame, with (0, 0) being the center.
+The rendering/scaling methods provided in AbstractMinigameEvent are based on the x/y of AbstractMinigame, with (0, 0) being the center. Just like the base update/render, using these methods is optional.
